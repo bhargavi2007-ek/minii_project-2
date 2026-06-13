@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Real Estate Listings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <h2>🏡 Real Estate Manager</h2>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Add Listing</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Browse Listings</h1>
+    <div class="filters">
+      <input type="text" id="search" placeholder="Search by title or location...">
+      <select id="priceFilter">
+        <option value="">All Prices</option>
+        <option value="low">Below ₹10,00,000</option>
+        <option value="mid">₹10,00,000 - ₹50,00,000</option>
+        <option value="high">Above ₹50,00,000</option>
+      </select>
+      <select id="locationFilter">
+        <option value="">All Locations</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Bengaluru">Bengaluru</option>
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Kolkata">Kolkata</option>
+        <option value="Kakinada">Kakinada</option>
+        <option value="Visakhapatnam">Visakhapatnam</option>
+      </select>
+      <select id="sortFilter">
+        <option value="">Sort By</option>
+        <option value="asc">Price: Low to High</option>
+        <option value="desc">Price: High to Low</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="listingContainer"></main>
+
+  <section class="add-listing">
+    <h2>Add New Listing</h2>
+    <form id="listingForm">
+        
+
+      <input type="text" id="title" placeholder="Property Title" required>
+      <input type="text" id="location" placeholder="Location (e.g. Hyderabad)" required>
+      <input type="number" id="price" placeholder="Price in ₹" required>
+      <input type="url" id="image" placeholder="Image URL" required>
+      <button type="submit">Add Listing</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
